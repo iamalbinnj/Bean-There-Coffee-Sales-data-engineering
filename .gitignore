@@ -1,0 +1,69 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Generated data
+data/staging/*
+data/processed/*
+data/rejected/*
+
+# Preserve directory structure
+!data/staging/.gitkeep
+!data/processed/.gitkeep
+!data/rejected/.gitkeep
+
+# Test and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Database backups and local files
+*.sql.gz
+*.sqlite3
+*.db
+
+# Generated reports
+reports/*
+!reports/.gitkeep
